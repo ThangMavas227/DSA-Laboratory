@@ -5,13 +5,13 @@ import java.util.*;
 public class b {
 
     public static final class Inventory {
-        final Map<Integer, Integer> stock = new HashMap<>();
+        private final Map<Integer, Integer> stock = new HashMap<>();
 
         public void addItem(int item, int amount) {
             stock.put(item, amount);
         }
 
-        String sell(int item, int quantity) {
+        public String sell(int item, int quantity) {
             int available = stock.getOrDefault(item, 0);
 
             if (available >= quantity) {
